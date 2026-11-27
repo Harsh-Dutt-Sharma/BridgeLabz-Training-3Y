@@ -1,0 +1,39 @@
+{
+    "timetable": [
+        {
+            "id": 1,
+            "day": "Monday",
+            "subject": "Maths",
+            "faculty": "Dr Sharma",
+            "time": "9:00-10:00"
+        },
+        {
+            "id": 2,
+            "day": "Monday",
+            "subject": "JavaScript",
+            "faculty": "Mr Verma",
+            "time": "10:00-11:00"
+        },
+        {
+            "id": 3,
+            "day": "Tuesday",
+            "subject": "Deep Learning",
+            "faculty": "Dr Singh",
+            "time": "11:00-12:00"
+        },
+        {
+            "id": 4,
+            "day": "Wednesday",
+            "subject": "Automata",
+            "faculty": "Ms Gupta",
+            "time": "12:00-1:00"
+        },
+        {
+            "id": 5,
+            "day": "Friday",
+            "subject": "Microprocessor",
+            "faculty": "Mr Yadav",
+            "time": "2:00-3:00"
+        }
+    ]
+}

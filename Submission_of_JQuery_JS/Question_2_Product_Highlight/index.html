@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Highlight</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <h1>Product Highlight</h1>
+        <p class="subtitle">Click, hover, or favorite a product.</p>
+
+        <section class="products">
+            <article class="product" data-discount="true" data-stock="yes">
+                <h2>Wireless Mouse</h2>
+                <p class="price">₹999 <span class="discount">Discount</span></p>
+                <p class="details">Ergonomic mouse with wireless connectivity.</p>
+                <button class="favorite">♡ Favorite</button>
+            </article>
+
+            <article class="product" data-discount="false" data-stock="yes">
+                <h2>Keyboard</h2>
+                <p class="price">₹1,499</p>
+                <p class="details">Comfortable keyboard for everyday use.</p>
+                <button class="favorite">♡ Favorite</button>
+            </article>
+
+            <article class="product" data-discount="true" data-stock="no">
+                <h2>Headphones</h2>
+                <p class="price">₹2,499 <span class="discount">Discount</span></p>
+                <p class="details">Noise-isolating headphones.</p>
+                <button class="favorite">♡ Favorite</button>
+            </article>
+
+            <article class="product" data-discount="false" data-stock="yes">
+                <h2>USB Hub</h2>
+                <p class="price">₹799</p>
+                <p class="details">Four-port USB hub.</p>
+                <button class="favorite">♡ Favorite</button>
+            </article>
+
+            <article class="product" data-discount="true" data-stock="yes">
+                <h2>Webcam</h2>
+                <p class="price">₹1,899 <span class="discount">Discount</span></p>
+                <p class="details">HD webcam for meetings and classes.</p>
+                <button class="favorite">♡ Favorite</button>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
